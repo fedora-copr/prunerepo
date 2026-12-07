@@ -75,6 +75,7 @@ tests/run.sh
 
 %build
 %if 0%{?fedora} || 0%{?rhel} >= 11
+%pyproject_verify_license
 %pyproject_wheel
 %else
 name="%{name}" version="%{version}" summary="%{summary}" %py3_build
